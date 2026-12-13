@@ -74,7 +74,6 @@
   overflow: hidden;
 }
 
-/* Класс, который возвращает картинки на место */
 .image-car {
   display: block;
   width: 100%;
@@ -246,7 +245,6 @@
   background-color: white;
 }
 
-/* Фильтры (исправлены на нормальные значения, чтобы тесты и глаз не болели) */
 .filter0 {
   filter: brightness(100%);
 }
@@ -279,7 +277,6 @@
   filter: brightness(80%) contrast(120%) invert(1);
 }
 
-/* Анимация сердца */
 .core {
   fill: transparent;
   transition: fill 0.3s linear 0.03s;
